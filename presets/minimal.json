@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "preset": "minimal",
+  "description": "Bare minimum fields. Just track who, what, and next steps.",
+  "fields": {
+    "contact": [
+      {"key": "contact_name", "label": "Contact Name", "type": "text", "active": true},
+      {"key": "contact_email", "label": "Contact Email", "type": "text", "active": true},
+      {"key": "website", "label": "Website", "type": "text", "active": true}
+    ],
+    "deal": [
+      {"key": "deal_value", "label": "Deal Value", "type": "currency", "active": true}
+    ],
+    "notes": [
+      {"key": "next_action", "label": "Next Action", "type": "text", "active": true}
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "preset": "default",
+  "description": "Balanced pipeline tracking with standard fields for contact info, deal details, and notes.",
+  "fields": {
+    "contact": [
+      {"key": "contact_name", "label": "Contact Name", "type": "text", "active": true},
+      {"key": "contact_email", "label": "Contact Email", "type": "text", "active": true},
+      {"key": "contact_phone", "label": "Contact Phone", "type": "text", "active": false},
+      {"key": "contact_job_title", "label": "Job Title", "type": "text", "active": false},
+      {"key": "contact_role", "label": "Contact Role", "type": "picklist", "options": ["decision_maker", "influencer", "contact"], "active": false},
+      {"key": "company_size", "label": "Company Size", "type": "picklist", "options": ["solo", "2-10", "11-50", "51-200", "200+"], "active": false},
+      {"key": "website", "label": "Website", "type": "text", "active": true}
+    ],
+    "deal": [
+      {"key": "deal_value", "label": "Deal Value", "type": "currency", "active": true},
+      {"key": "currency", "label": "Currency", "type": "picklist", "options": ["USD", "EUR", "GBP", "CAD", "AUD"], "active": true},
+      {"key": "probability", "label": "Probability %", "type": "number", "min": 0, "max": 100, "active": true},
+      {"key": "close_date", "label": "Close Date", "type": "date", "active": true},
+      {"key": "deal_type", "label": "Deal Type", "type": "picklist", "options": ["one_off", "retainer", "project", "hourly"], "active": false},
+      {"key": "contract_length", "label": "Contract Length", "type": "picklist", "options": ["one_month", "three_months", "six_months", "twelve_months", "ongoing"], "active": false}
+    ],
+    "scoring": [
+      {"key": "lead_score", "label": "Lead Score (1-10)", "type": "number", "min": 1, "max": 10, "active": true},
+      {"key": "data_confidence", "label": "Data Confidence", "type": "picklist", "options": ["HIGH", "MEDIUM", "LOW"], "active": false}
+    ],
+    "notes": [
+      {"key": "research_notes", "label": "Research Notes", "type": "text", "active": true},
+      {"key": "pitch_notes", "label": "Pitch Notes", "type": "text", "active": false},
+      {"key": "discovery_notes", "label": "Discovery Notes", "type": "text", "active": false},
+      {"key": "proposal_summary", "label": "Proposal Summary", "type": "text", "active": true},
+      {"key": "proposal_date", "label": "Proposal Date", "type": "date", "active": true},
+      {"key": "last_follow_up", "label": "Last Follow-Up", "type": "date", "active": true},
+      {"key": "next_action", "label": "Next Action", "type": "text", "active": true}
+    ],
+    "win_loss": [
+      {"key": "lost_reason", "label": "Lost Reason", "type": "picklist", "options": ["no_budget", "went_competitor", "no_response", "bad_fit", "timing", "other"], "active": true},
+      {"key": "lost_date", "label": "Lost Date", "type": "date", "active": true},
+      {"key": "competitor_chosen", "label": "Competitor Chosen", "type": "text", "active": false},
+      {"key": "won_date", "label": "Won Date", "type": "date", "active": true}
+    ],
+    "timeline": [
+      {"key": "first_contact_date", "label": "First Contact Date", "type": "date", "active": false}
+    ]
+  }
+}

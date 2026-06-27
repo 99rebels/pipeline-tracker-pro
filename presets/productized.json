@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "preset": "productized",
+  "description": "For productized service businesses with fixed pricing tiers.",
+  "fields": {
+    "contact": [
+      {"key": "contact_name", "label": "Contact Name", "type": "text", "active": true},
+      {"key": "contact_email", "label": "Contact Email", "type": "text", "active": true},
+      {"key": "website", "label": "Website", "type": "text", "active": true},
+      {"key": "company_size", "label": "Company Size", "type": "picklist", "options": ["solo", "2-10", "11-50", "51-200", "200+"], "active": true}
+    ],
+    "deal": [
+      {"key": "deal_value", "label": "Deal Value", "type": "currency", "active": true},
+      {"key": "currency", "label": "Currency", "type": "picklist", "options": ["USD", "EUR", "GBP", "CAD", "AUD"], "active": true},
+      {"key": "probability", "label": "Probability %", "type": "number", "min": 0, "max": 100, "active": true},
+      {"key": "close_date", "label": "Close Date", "type": "date", "active": true},
+      {"key": "deal_type", "label": "Plan Type", "type": "picklist", "options": ["starter", "pro", "enterprise", "custom"], "active": true},
+      {"key": "contract_length", "label": "Billing Cycle", "type": "picklist", "options": ["monthly", "quarterly", "annual", "lifetime"], "active": true}
+    ],
+    "notes": [
+      {"key": "research_notes", "label": "Research Notes", "type": "text", "active": true},
+      {"key": "proposal_summary", "label": "Proposal Summary", "type": "text", "active": false},
+      {"key": "proposal_date", "label": "Proposal Date", "type": "date", "active": true},
+      {"key": "last_follow_up", "label": "Last Follow-Up", "type": "date", "active": true},
+      {"key": "next_action", "label": "Next Action", "type": "text", "active": true}
+    ],
+    "win_loss": [
+      {"key": "lost_reason", "label": "Lost Reason", "type": "picklist", "options": ["too_expensive", "went_competitor", "no_response", "bad_fit", "timing", "other"], "active": true},
+      {"key": "lost_date", "label": "Lost Date", "type": "date", "active": true},
+      {"key": "won_date", "label": "Won Date", "type": "date", "active": true}
+    ]
+  }
+}
